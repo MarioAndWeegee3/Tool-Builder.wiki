@@ -14,5 +14,5 @@ Gold handles are made from Gold Ingots. Two Gold Ingots on top of each other mak
 
 Gold handles change the following properties:
 * Decrease Base Durability by 10
-* Increase Final Durability to 110%
+* Increase Final Durability to 120%
 * Increase Enchantability by 10
