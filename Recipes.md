@@ -12,8 +12,7 @@ Where x is the head material and y is the handle.
 ## Knife
 Use the pattern:
 
-x
-
-y
+    x
+    y
 
 Where x is the head material and y is the handle.
