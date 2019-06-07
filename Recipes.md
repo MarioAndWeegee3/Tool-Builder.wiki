@@ -5,7 +5,9 @@ For tools of types that exist in vanilla Minecraft, just use the head material a
 Use the pattern:
 
 `xxx
+
 xyx
+
  y `
 
 Where x is the head material and y is the handle.
@@ -13,6 +15,7 @@ Where x is the head material and y is the handle.
 Use the pattern:
 
 `x
+
 y`
 
 Where x is the head material and y is the handle.
