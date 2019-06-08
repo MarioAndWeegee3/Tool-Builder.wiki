@@ -19,3 +19,13 @@ Copper heads have the following properties:
 * The same enchantability as iron
 
 Copper tools can be repaired using Copper Ingots.
+
+## Silver
+Silver heads have the following properties:
+* 1 higher attack damage than iron
+* 1 higher mining speed than diamond
+* 20 lower durability than iron
+* The same mining level as iron
+* 5 lower enchantability than gold
+
+Silver tools can be repaired using silver ingots
