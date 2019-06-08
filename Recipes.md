@@ -16,3 +16,11 @@ Use the pattern:
     y
 
 Where x is the head material and y is the handle.
+## Greatsword
+Use the pattern:
+
+    xx
+    xx
+    y
+
+Where x is the head material and y is the handle.
