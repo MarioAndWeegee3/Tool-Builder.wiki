@@ -4,11 +4,11 @@ For tools of types that exist in vanilla Minecraft, just use the head material a
 ## Hammer
 Use the pattern:
 
-    xxx
-    xyx
+    zxz
+     y
      y
 
-Where x is the head material and y is the handle.
+Where x is the head material, z is the block of the head material, and y is the handle.
 ## Knife
 Use the pattern:
 
