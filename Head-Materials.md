@@ -1,5 +1,5 @@
 # Vanilla
-Wood, stone, iron, gold, and diamond heads use the same properties as vanilla. Wood heads also have the Growing property.
+Wood, stone, iron, gold, and diamond heads use the same properties as vanilla. Wood heads also have the Growing effect.
 # New
 ## Steel
 Steel heads have the following properties:
@@ -73,3 +73,9 @@ Aluminum tools have the following properties:
 
 Aluminum tools can be repaired using Aluminum Ingots
 
+# Effects
+There are 4 different Effects that a tool can have:
+* Extra Experience - Mined blocks will drop extra experience.
+* Poisonous - Hits will inflict Poison on the target.
+* Holy - Does extra damage to Undead.
+* Growing - Will slowly repair in the inventory. Will not repair if held.
