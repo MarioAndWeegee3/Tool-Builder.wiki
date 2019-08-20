@@ -1,5 +1,5 @@
 # Vanilla
-Wood, stone, iron, gold, and diamond heads use the same properties as vanilla
+Wood, stone, iron, gold, and diamond heads use the same properties as vanilla. Wood heads also have the Growing property.
 # New
 ## Steel
 Steel heads have the following properties:
@@ -17,7 +17,7 @@ Copper heads have the following properties:
 * 50 higher durability than stone
 * The same mining level as stone
 * The same enchantability as iron
-* Gives extra Experience when you mine a block.
+* Extra Experience
 
 Copper tools can be repaired using Copper Ingots.
 
@@ -28,6 +28,7 @@ Silver heads have the following properties:
 * 20 lower durability than iron
 * The same mining level as iron
 * 5 lower enchantability than gold
+* Holy
 
 Silver tools can be repaired using silver ingots
 
@@ -38,7 +39,7 @@ Lead heads have the following properties:
 * 50 higher durability than Iron
 * The same mining level as Iron
 * The same enchantability as Iron
-* Gives target Poison on hit
+* Poisonous
 
 Lead tools can be repaired using lead ingots.
 
@@ -47,8 +48,28 @@ Obsidian heads have the following properties:
 * 1 higher attack damage than Diamond
 * 2 higher mining speed than Diamond
 * 3200 durability
-* Mining level 4
+* Mining level 3
 * The same enchantability as Stone
 
 Obsidian tools can be repaired using Obsidian Plates.
+
+## Cobalt
+Cobalt tools have the following properties:
+* Same attack damage as Diamond
+* 6 higher mining speed than Diamond
+* 100 higher durability than Iron
+* Same mining level as Diamond
+* 3 lower enchantability than Diamond
+
+Cobalt tools can be repaired using Cobalt Ingots
+
+## Aluminum
+Aluminum tools have the following properties:
+* Same attack damage as Iron
+* 0.75 higher mining speed than Iron
+* 10 lower durability than Iron
+* Same mining level as Iron
+* Same enchantability as Iron
+
+Aluminum tools can be repaired using Aluminum Ingots
 
