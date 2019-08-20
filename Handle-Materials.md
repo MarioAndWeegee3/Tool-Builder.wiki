@@ -34,3 +34,6 @@ Diamond handles change the following properties:
 * Increase Final Durability to 125%
 * Increase Mining/Attack Speed to 120%
 * Decrease Enchantability by 10
+
+# Gripping
+Handles can be gripped to increase the final tool's attack speed and mining speed.
