@@ -1,20 +1,43 @@
-# Weight
-Weight is a system for Armor that affects your movement speed.
-## Weights
-* Very Light (-1) - Increases movement speed. Unused by default, but there if a mod wants to use it.
-* Light (0) - Leaves movement speed alone.
-* Medium (1) - Slows you down a little.
-* Heavy (2) - Slows you down more than Medium.
-## Configuration
-* Weight can be disabled
-* You can configure the weight for all vanilla and modded armor (except Tool Builder)
-* If an armor material is not in the config, it will have weight Light
-* You can configure the multipliers that each weight applies to your movement speed. The number here is _subtracted_ from 1 to get the final speed multiplier. That is why Very Light is negative and the rest are positive.
-
-## Using the Weight system in your mod
-Rather than adding your Armor Material to the config, you can also add Tool Builder as a dependency.
-### Adding a weight
-* In your Armor Materials enum/class (the one that implements `ArmorMaterial`), also implement `ArmorWeight`
-* In the `getWeight` method, return one of a few values: `ArmorWeight.VERY_LIGHT`, `ArmorWeight.LIGHT`, `ArmorWeight.MEDIUM`, or `ArmorWeight.HEAVY`. These values are ints, but they are the only valid weights.
-
-That's it! In-game, you should see a tooltip on the Armor Item that says "Weight: " then the weight you set.
+# Materials
+Armor Materials take the following properties from a base Head Material:
+* Enchantability
+* Repair Ingredient
+* Name
+This mod adds the following Armor Materials:
+* Wood:
+    * Durability Multiplier 3
+    * Protection values {1,1,2,1}
+    * Toughness 0
+* Stone:
+    * Durability Multiplier 4
+    * Protection values {1,2,2,1}
+    * Toughness 1
+* Copper:
+    * Durability Multiplier 10
+    * Protection values {1,4,5,2}
+    * Toughness 0
+* Lead:
+    * Durability Multiplier 17
+    * Protection values {2,5,6,2}
+    * Toughness 0.5
+* Silver:
+    * Durability Multiplier 12
+    * Protection values {2,4,5,2}
+    * Toughness 0
+* Steel:
+    * Durability Multiplier 18
+    * Protection values {3,5,7,3}
+    * Toughness 0.75
+* Obsidian:
+    * Durability Multiplier 42
+    * Protection values {5,8,10,5}
+    * Toughness 3
+* Cobalt:
+    * Durability Multiplier 20
+    * Protection values {3,5,6,3}
+    * Toughness 0
+    * Reduces Fall Damage
+* Aluminum:
+    * Durability Multiplier 13
+    * Protection values {2,5,6,2}
+    * Toughness 0
