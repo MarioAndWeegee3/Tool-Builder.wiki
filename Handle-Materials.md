@@ -37,3 +37,18 @@ Diamond handles change the following properties:
 
 # Gripping
 Handles can be gripped to increase the final tool's attack speed and mining speed.
+
+# Bow Draw Speed
+
+This is the method that calculates the draw speed multiplier:
+```java
+public float getDrawSpeedMultiplier(){
+    if(speedMod > 1){
+        return speedMod + 0.15f;
+    } else if(speedMod < 1){
+        return speedMod - 0.15f;
+    } else {
+        return speedMod;
+    }
+}
+```
