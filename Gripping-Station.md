@@ -1,4 +1,5 @@
 # Usage
+**_The Gripping Station does not have a GUI!_**
 ## Basic
 Use the Gripping Station with:
 * A tool to insert it
